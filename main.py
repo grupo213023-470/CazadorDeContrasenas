@@ -141,6 +141,7 @@ class JuegoCazador:
             messagebox.showwarning("Dato Inválido", str(e))
         except Exception as e:
             messagebox.showerror("Error Inesperado", f"Ocurrió algo: {e}")
+            
 
 # ==========================================
 # INICIO DE LA APLICACIÓN
