@@ -1,232 +1,153 @@
-# 🔐 Proyecto Final — Cazador de Contraseñas  
-## Fase 5 — Programación Orientada a Objetos (POO)
+# Juego Cazador de Contraseñas
 
-Sistema interactivo desarrollado en **Python** utilizando el paradigma de **Programación Orientada a Objetos (POO)** y la librería gráfica **Tkinter**.  
+Proyecto final desarrollado en Python para el curso de Programación de la Universidad Nacional Abierta y a Distancia (UNAD).
 
-El proyecto fue realizado como actividad final del curso de Programación de la **Universidad Nacional Abierta y a Distancia (UNAD)**.
-
-El usuario asume el rol de un **Cazador de Contraseñas**, cuya misión es generar claves válidas para abrir distintos tipos de cofres y obtener la mayor cantidad de puntos posible.
+El programa consiste en un juego interactivo orientado a objetos donde el usuario debe generar contraseñas válidas para abrir cofres y acumular puntos.
 
 ---
 
-# 🎮 Descripción del Juego
-
-El jugador debe ingresar una longitud válida para generar una contraseña aleatoria segura.
-
-Dependiendo de la calidad de la contraseña generada, el sistema entregará un tipo de cofre distinto:
-
-| Tipo de Cofre | Puntaje |
-|---|---|
-| 🟢 Común | +10 |
-| 🔵 Raro | +25 |
-| 🟡 Legendario | +50 |
-| 🔴 Maldito | -20 |
-
-El objetivo es acumular la mayor cantidad de puntos abriendo cofres válidos.
+# Información académica
+- **Autor:** Armando Trout Garcia
+- **Universidad:** Universidad Nacional Abierta y a Distancia - UNAD
+- **Escuela:** ECBTI
+- **Curso:** Programación
+- **Código:** 213023
+- **Actividad:** Fase 5 - Entrega proyecto de software
 
 ---
 
-# 🚀 Características Principales
+#  Descripción del proyecto
 
-## ✅ Generación Automática de Contraseñas
-El sistema genera contraseñas aleatorias según la longitud indicada por el usuario.
+El juego pone al usuario en el rol de un **Cazador de Contraseñas**, donde deberá generar contraseñas seguras para abrir cofres y obtener recompensas.
 
-Las claves incluyen:
+Cada contraseña válida abrirá un cofre aleatorio que otorgará puntos positivos, mientras que las contraseñas inválidas abrirán un cofre maldito que restará puntos.
 
-- Letras mayúsculas
-- Letras minúsculas
-- Números
-- Caracteres especiales
+El juego fue desarrollado utilizando Programación Orientada a Objetos (POO), manejo de excepciones y generación aleatoria de datos.
 
 ---
 
-## ✅ Validación de Seguridad
+# 🎮 Características del juego
 
-Todas las contraseñas deben cumplir obligatoriamente con:
+✅ Generación aleatoria de contraseñas  
+✅ Validación automática de reglas de seguridad  
+✅ Sistema de puntajes  
+✅ Cofres aleatorios  
+✅ Manejo de excepciones personalizadas  
+✅ Interfaz interactiva en consola  
+✅ Juego por rondas  
+✅ Código modular y organizado  
+✅ Programación Orientada a Objetos  
 
-- Mínimo 8 caracteres
-- Al menos una letra mayúscula
-- Al menos una letra minúscula
-- Al menos un número
-- Al menos un carácter especial
-- No repetir caracteres
+---
 
-Caracteres especiales permitidos:
+# 🔒 Reglas de las contraseñas
 
-```python
-¿¡?=)(/¨*+-%&$#!.
+Las contraseñas generadas deben cumplir obligatoriamente las siguientes condiciones:
+
+- Tener mínimo 8 caracteres.
+- Contener al menos:
+  - Una letra mayúscula.
+  - Una letra minúscula.
+  - Un número.
+  - Un carácter especial.
+- No repetir caracteres.
+- Generarse completamente de forma aleatoria.
+
+## Caracteres especiales permitidos
+
+```txt
+¿¡?=)(/¨*+-%&$#!
 ```
 
 ---
 
-## ✅ Manejo de Excepciones
+#  Estructura del proyecto
 
-El proyecto implementa excepciones personalizadas para mejorar la robustez del software:
+El proyecto está dividido en varias clases para aplicar correctamente Programación Orientada a Objetos.
 
-- `LongitudInvalidaError`
-- `DatoNoNumericoError`
+## Clase `Contrasena`
 
-Esto evita fallos del sistema cuando el usuario ingresa datos incorrectos.
+Se encarga de:
 
----
-
-# 🌟 Funcionalidades Innovadoras
-
-Con el objetivo de alcanzar el nivel alto de creatividad en la rúbrica de evaluación, se implementaron las siguientes mejoras:
+- Generar contraseñas aleatorias.
+- Validar las reglas establecidas.
+- Comprobar requisitos de seguridad.
 
 ---
 
-## 🎨 Interfaz Gráfica Moderna
+## Clase `Cofre`
 
-La aplicación fue desarrollada completamente con la librería:
+Representa los cofres disponibles dentro del juego.
 
-- Tkinter
-
-Incluye:
-
-- Ventana centrada automáticamente
-- Tema oscuro
-- Panel de estadísticas
-- Área dinámica de mensajes
+| Tipo de Cofre | Puntos |
+|---|---|
+| Común | +10 |
+| Raro | +25 |
+| Legendario | +50 |
+| Maldito | -20 |
 
 ---
 
-## 🌙 Modo Oscuro
+## Clase `JuegoCazador`
 
-La interfaz utiliza:
+Administra:
 
-- Fondo negro
-- Texto blanco
-- Diseño visual moderno
-
-Mejorando la estética y experiencia de usuario.
-
----
-
-## 🎯 Modo Desafío — “Caza el Botón”
-
-El juego incluye un modo especial de dificultad donde el botón principal se mueve aleatoriamente cuando el usuario intenta presionarlo.
-
-Esto añade:
-
-- Interactividad
-- Dificultad
-- Dinamismo
+- El flujo del juego.
+- El puntaje acumulado.
+- Las rondas.
+- La interacción con el usuario.
+- El manejo de errores y excepciones.
 
 ---
 
-## 📊 Sistema de Estadísticas
+# ⚠️ Manejo de excepciones
 
-El programa registra en tiempo real:
+El sistema implementa excepciones personalizadas para mejorar la robustez del programa.
 
-- Puntaje total
-- Cantidad de cofres comunes
-- Cantidad de cofres raros
-- Cantidad de cofres legendarios
-- Cantidad de cofres malditos
+Se controlan errores como:
 
----
-
-## 📌 Menú Superior
-
-La aplicación cuenta con un menú que permite:
-
-- Activar modo normal
-- Activar modo aleatorio
-- Visualizar información del proyecto
+- Longitudes inválidas.
+- Ingreso de datos no numéricos.
+- Contraseñas inválidas.
+- Opciones incorrectas del menú.
+- Entradas inesperadas del usuario.
 
 ---
 
-# 🛠️ Programación Orientada a Objetos (POO)
+# Tecnologías utilizadas
 
-El sistema fue desarrollado aplicando los principales conceptos de POO:
+- Python 3
+- Programación Orientada a Objetos
+- Librería `random`
+- Librería `string`
+- Manejo de excepciones
 
----
-
-## 🔹 Encapsulamiento
-
-Las clases almacenan atributos y métodos relacionados con su funcionalidad.
-
----
-
-## 🔹 Herencia
-
-La clase `Cofre` funciona como superclase de:
-
-- `CofreComun`
-- `CofreRaro`
-- `CofreLegendario`
-- `CofreMaldito`
 
 ---
 
-## 🔹 Polimorfismo
+# ▶️ Cómo ejecutar el proyecto
 
-Cada tipo de cofre redefine su comportamiento mediante el uso de `super()`.
+## 1️⃣ Instalar Python
 
----
+Descargar Python desde:
 
-## 🔹 Abstracción
-
-Los métodos separan la lógica del sistema:
-
-- Generación de claves
-- Validación
-- Interfaz gráfica
-- Control del juego
+https://www.python.org/
 
 ---
 
-# 📦 Estructura del Proyecto
+## 2️⃣ Verificar instalación
+
+Abrir terminal o CMD y ejecutar:
 
 ```bash
-📁 Proyecto
-│
-├── main.py
-├── README.md
-└── Evidencias.pdf
+python --version
 ```
 
 ---
 
-# 🧩 Clases Implementadas
+## 3️⃣ Ejecutar el programa
 
-## 🔐 Clase `Contrasena`
-
-Responsable de:
-
-- Generar contraseñas aleatorias
-- Validar requisitos de seguridad
-
----
-
-## 📦 Clase `Cofre`
-
-Clase padre utilizada mediante herencia para representar distintos tipos de cofres.
-
----
-
-## 🎮 Clase `JuegoCazador`
-
-Clase principal encargada de:
-
-- Control del juego
-- Interfaz gráfica
-- Puntajes
-- Eventos
-- Estadísticas
-
----
-
-# ▶️ Instalación y Ejecución
-
-## Requisitos
-
-- Python 3.12 o superior
-
----
-
-## Ejecutar el programa
+Ubicarse en la carpeta del proyecto y ejecutar:
 
 ```bash
 python main.py
@@ -234,47 +155,77 @@ python main.py
 
 ---
 
-# 📸 Evidencias
+#  Funcionamiento del juego
 
-El proyecto incluye:
-
-- Capturas de ejecución
-- Documento PDF
-- Video explicativo en YouTube
-
-En el video se explica:
-
-- Código fuente
-- Funcionamiento
-- Ejecución completa del sistema
-
----
-
-# 👨‍💻 Autor
-
-## Estudiante
-Armando Guillermo Trout Garcia
-
-## Curso
-Programación — Código 213023
-
-## Grupo
-213023_470
-
-## Programa
-Ingeniería Electrónica
-
-## Universidad
-Universidad Nacional Abierta y a Distancia — UNAD
+1. El usuario ingresa la longitud deseada de la contraseña.
+2. El sistema genera una contraseña aleatoria.
+3. La contraseña es validada automáticamente.
+4. Si es válida:
+   - Se abre un cofre aleatorio.
+   - El jugador gana puntos.
+5. Si es inválida:
+   - Se abre un cofre maldito.
+   - El jugador pierde puntos.
+6. El usuario puede seguir jugando o salir del juego.
 
 ---
 
-# ⚖️ Licencia y Uso Académico
 
-Este proyecto fue desarrollado exclusivamente con fines académicos.
+#  Objetivos
 
-Se prohíbe la copia total o parcial del código sin autorización del autor, de acuerdo con las políticas de plagio establecidas por la UNAD.
+## Objetivo general
+
+Desarrollar un juego interactivo en Python aplicando Programación Orientada a Objetos, manejo de excepciones y generación aleatoria de contraseñas.
 
 ---
 
-# ⭐ Proyecto desarrollado en Python + Tkinter + POO
+## Objetivos específicos
+
+- Aplicar clases, atributos y métodos.
+- Implementar herencia y polimorfismo.
+- Utilizar manejo de excepciones.
+- Crear validaciones de seguridad.
+- Desarrollar un sistema de puntajes dinámico.
+
+---
+
+# 💡 Conceptos aplicados
+
+Durante el desarrollo del proyecto se aplicaron conceptos como:
+
+- Clases
+- Objetos
+- Encapsulamiento
+- Herencia
+- Polimorfismo
+- Métodos
+- Atributos
+- Excepciones
+- Aleatoriedad
+- Validación de datos
+
+---
+
+
+# 📖 Referencias
+
+- Van Rossum, G., & Drake Jr, F. L. (2024). *El tutorial de Python*.
+- Python Software Foundation.  
+  https://docs.python.org/es/3/
+
+- Rodríguez Guerrero, R., Vanegas, C. A., & Castang Montiel, G. (2020). *Python a su alcance*.
+
+
+---
+
+# ⭐ Comentarios finales
+
+Este proyecto permitió fortalecer conocimientos relacionados con:
+
+- Desarrollo de software en Python.
+- Programación Orientada a Objetos.
+- Diseño de aplicaciones robustas.
+- Manejo de excepciones.
+- Desarrollo de lógica algorítmica.
+
+Además, permitió aplicar soluciones creativas e interactivas para cumplir los requerimientos planteados en la actividad académica.
